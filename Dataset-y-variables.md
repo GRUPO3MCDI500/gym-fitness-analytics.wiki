@@ -1,16 +1,21 @@
-# Dataset y variables
+<html>
+<body>
+<!--StartFragment--><pre class="overflow-visible! px-0!" data-start="104" data-end="1023"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span># Dataset y variables</span><br><br><span>## Dataset utilizado</span><br><br><span>El proyecto utiliza el dataset **World Gym &amp; Fitness Trends 2000-2026**, disponible en formato CSV bajo el archivo `clean_gym_data.csv`.</span><br><br><span>Este conjunto de datos contiene información relacionada con la industria fitness y gimnasios a nivel internacional. Incluye variables asociadas a membresías de gimnasio, participación fitness, ingresos del sector, cantidad de gimnasios, penetración de gimnasios, economía, urbanización, obesidad e inactividad física.</span><br><br><span>El dataset permite estudiar la evolución global del sector fitness y analizar posibles relaciones entre el crecimiento de la industria, las condiciones económicas de los países, el acceso a servicios fitness y ciertos indicadores de salud pública.</span><br><br><span>---</span><br><br><span>## Ubicación del dataset en el repositorio</span><br><br><span>El archivo principal del dataset se almacena en la siguiente ruta:</span><br><br><span>```text</span><br><span>data/raw/clean_gym_data.csv</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
+<p data-start="1025" data-end="1277">La carpeta <code data-start="1036" data-end="1047">data/raw/</code> se utiliza para conservar el dataset original sin modificaciones. Esta decisión permite proteger la fuente base del análisis y evita que el archivo original sea alterado accidentalmente durante las fases posteriores del proyecto.</p>
+<p data-start="1279" data-end="1399">En caso de realizar transformaciones, limpieza o generación de nuevas versiones del dataset, estas deberán guardarse en:</p>
+<pre class="overflow-visible! px-0!" data-start="1401" data-end="1428"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>data/processed/</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
+<p data-start="1430" data-end="1483">De esta forma se mantiene una separación clara entre:</p>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Tipo de dato | Ubicación | Propósito
+-- | -- | --
+Dato original | data/raw/ | Mantener la fuente inicial sin modificaciones.
+Dato procesado | data/processed/ | Guardar versiones limpias o transformadas en fases posteriores.
 
-## Dataset utilizado
-
-El proyecto utiliza el dataset **World Gym & Fitness Trends 2000-2026**, disponible en formato CSV bajo el archivo `clean_gym_data.csv`.
-
-Este dataset contiene información relacionada con la industria fitness y gimnasios a nivel internacional, incorporando variables de membresías, participación fitness, ingresos, cantidad de gimnasios, penetración de gimnasios, economía, urbanización, obesidad e inactividad física.
-
----
-
-## Ubicación del dataset en el repositorio
-
-El archivo se almacena en la siguiente ruta:
-
-```text
-data/raw/clean_gym_data.csv
+</div></div>
+<hr data-start="12648" data-end="12651">
+<h2 data-section-id="97prdh" data-start="12653" data-end="12677">Justificación técnica</h2>
+<p data-start="12679" data-end="13005">El dataset es adecuado para la problemática porque permite relacionar variables de crecimiento de la industria fitness con indicadores económicos y de salud pública. Además, su estructura por país, región y año permite realizar análisis temporales, comparaciones regionales y posibles modelos predictivos en fases posteriores.</p>
+<p data-start="13007" data-end="13262">La decisión de mantener el archivo original en <code data-start="13054" data-end="13065">data/raw/</code> responde a una buena práctica de ciencia de datos: conservar siempre una copia sin modificar de la fuente inicial, de manera que cualquier transformación posterior pueda ser trazada y reproducida.</p>
+<p data-start="13264" data-end="13507">La validación automática del dataset mediante GitHub Actions fortalece la reproducibilidad, ya que permite verificar que el archivo utilizado por el equipo conserva la estructura esperada y puede ser cargado correctamente en un entorno limpio.</p><!--EndFragment-->
+</body>
+</html>
