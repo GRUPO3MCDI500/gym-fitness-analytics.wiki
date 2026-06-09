@@ -56,7 +56,7 @@ El proceso de Fase 2 mantiene la trazabilidad entre el archivo original ubicado 
 - [GitHub Models](GitHub-Models)
 - [Evidencias y anexos](Evidencias-y-anexos)
 - [Evidencias Fase 2](Evidencias-Fase-2)
-- [Riesgos, limitaciones y decisiones técnicas](Riesgos-limitaciones-y-decisiones-tecnicas)
+- [Riesgos, limitaciones y decisiones técnicas](https://github.com/GRUPO3MCDI500/gym-fitness-analytics/wiki/Riesgos,-limitaciones-y-decisiones-t%C3%A9cnicas)
 - [Referencias](Referencias)
 
 ---
